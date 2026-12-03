@@ -1,0 +1,1 @@
+numpy\nmatplotlib\nscikit-image\njupyter\n
